@@ -353,3 +353,10 @@ lto = "thin"
 inherits = "release"
 lto = "fat"
 codegen-units = 1
+
+# ROS 2 upstream preview: RustDDS and ros2-client with the six unmerged
+# upstream fixes that dora's ROS 2 bridge needs (Atostek/RustDDS#470, #475,
+# #477 and Atostek/ros2-client#84, #86, #88). See ROS2-UPSTREAM-PREVIEW.md.
+[patch.crates-io]
+rustdds = { git = "https://github.com/bobdingAI/RustDDS", branch = "dora-testing" }
+ros2-client = { git = "https://github.com/bobdingAI/ros2-client", branch = "dora-testing" }

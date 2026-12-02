@@ -3781,7 +3781,7 @@ dependencies = [
  "js-sys",
  "log",
  "wasm-bindgen",
- "windows-core 0.62.2",
+ "windows-core 0.61.2",
 ]
 
 [[package]]
@@ -4020,7 +4020,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2285ddfe3054097ef4b2fe909ef8c3bcd1ea52a8f0d274416caebeef39f04a65"
 dependencies = [
  "io-lifetimes",
- "windows-sys 0.52.0",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -5983,7 +5983,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1ad9c5423459fa2f729b8d9235fab810aa29628b171467744fc86d21460ad70d"
 dependencies = [
  "anyhow",
- "itertools 0.15.0",
+ "itertools 0.10.5",
  "proc-macro2",
  "quote",
  "syn 2.0.119",
@@ -6124,7 +6124,7 @@ dependencies = [
  "quinn-udp",
  "rustc-hash",
  "rustls",
- "socket2 0.6.5",
+ "socket2 0.5.10",
  "thiserror 2.0.21",
  "tokio",
  "tracing",
@@ -6165,7 +6165,7 @@ dependencies = [
  "cfg_aliases 0.2.2",
  "libc",
  "once_cell",
- "socket2 0.6.5",
+ "socket2 0.5.10",
  "tracing",
  "windows-sys 0.61.2",
 ]
@@ -6613,14 +6613,14 @@ dependencies = [
 [[package]]
 name = "ros2-client"
 version = "0.12.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1fe08f96d441e37bffbfa487f3feebbdc5952ee6db2edc7861592913328f7031"
+source = "git+https://github.com/bobdingAI/ros2-client?branch=dora-testing#aba4732c71a49dfa6d8851a6e7671094235cc88d"
 dependencies = [
  "async-channel",
  "cdr-encoding-size",
  "chrono",
  "clap",
  "futures",
+ "futures-timer",
  "itertools 0.15.0",
  "lazy_static",
  "log",
@@ -6746,8 +6746,7 @@ dependencies = [
 [[package]]
 name = "rustdds"
 version = "0.15.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "42683a88b9dc025d7d45771b88d20846443b4901ec4b045ca78b8dd316ab616f"
+source = "git+https://github.com/bobdingAI/RustDDS?branch=dora-testing#f4476cc80debe5afaae9e72e99b40e9583724fea"
 dependencies = [
  "bit-vec 0.10.2",
  "byteorder",
@@ -7893,7 +7892,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.4.3",
+ "getrandom 0.3.4",
  "once_cell",
  "rustix",
  "windows-sys 0.61.2",
